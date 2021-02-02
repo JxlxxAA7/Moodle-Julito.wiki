@@ -23,7 +23,41 @@ Una vez esté descargado metemos esa carpeta en **C:/xampp/htdocs** (La mía se 
 
 ## · Instalación Moodle
 
+Para entrar en la instalación de Moodle, vamos al navegador y buscamos localhost/moodle_julio/install.php. 
+A continuación seleccionamos el idioma para el Moodle.
+
+
 ![](https://github.com/JxlxxAA7/Moodle-Julito/blob/main/D.JPG)
 
+![](https://github.com/JxlxxAA7/Moodle-Julito/blob/main/E.JPG)
+
+Aquí seleccionamos la ruta de instalación del Moodle, tanto la URL como la ruta en local.
+![](https://github.com/JxlxxAA7/Moodle-Julito/blob/main/F.JPG)
+
+El siguiente paso sería seleccionar el tipo de base de datos, nosotros al usar XAMPP con PhpMyAdmin seleccionamos MariaDB.
+![](https://github.com/JxlxxAA7/Moodle-Julito/blob/main/G.JPG)
+
+En esta pestaña tocamos lo que son los ajustes de la base de datos, el servidor, el nombre (tiene que ser igual que hemos puesto en el PhpMyAdmin cuando la hemos creado)
+![](https://github.com/JxlxxAA7/Moodle-Julito/blob/main/H.JPG)
+
+Hacemos clic a **Continuar**.
+![](https://github.com/JxlxxAA7/Moodle-Julito/blob/main/I.JPG)
+
+En esta pestaña nos mostrará un resumen de lo instalado.
+
+![](https://github.com/JxlxxAA7/Moodle-Julito/blob/main/J.JPG)
+
+Ahora toca configurar tanto el nombre de usuario, como la contraseña y el correo, esto lo hacemos para tener acceso de Administrador al Moodle.
+![](https://github.com/JxlxxAA7/Moodle-Julito/blob/main/L.JPG)
+
+
+Ponemos el usuario y la contraseña
+
+![](https://github.com/JxlxxAA7/Moodle-Julito/blob/main/O.JPG)
+
+_____________________________________________________________________
+
+Aquí estamos ya dentro
+![](https://github.com/JxlxxAA7/Moodle-Julito/blob/main/N.JPG)
 
 

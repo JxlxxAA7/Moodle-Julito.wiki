@@ -16,10 +16,14 @@ Descargar del Moodle --> (Enlace) https://download.moodle.org/
 
 Si estamos en Windows nos descargamos la versión más reciente que sea estable en formato **.zip**
 
+![](https://github.com/JxlxxAA7/Moodle-Julito/blob/main/B.JPG)
+
+Una vez esté descargado metemos esa carpeta en **C:/xampp/htdocs** (La mía se llama **moodle_julio**)
+
+
+## · Instalación Moodle
+
+![](https://github.com/JxlxxAA7/Moodle-Julito/blob/main/D.JPG)
 
 
 
-
-
-
-![](https://github.com/JxlxxAA7/Moodle-Julito/blob/main/A.JPG)
